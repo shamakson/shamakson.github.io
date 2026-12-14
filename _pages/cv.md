@@ -66,31 +66,27 @@ Thesis grade: 1.0
 *Federal University of Technology, Akure, Nigeria — 2012*  
 Thesis grade: A
 
-## Publications
+Publications
+======
+  <ul>{% for post in site.publications reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
+  
 
-<ul>
-{% for post in site.publications reversed %}
-  {% include archive-single-cv.html %}
-{% endfor %}
-</ul>
+Talks
+======
+  <ul>{% for post in site.talks reversed %}
+    {% include archive-single-talk-cv.html  %}
+  {% endfor %}</ul>
+  
+Teaching
+======
+  <ul>{% for post in site.teaching reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
 
-## Research Presentations
-
-<ul>
-{% for post in site.talks reversed %}
-  {% include archive-single-talk-cv.html %}
-{% endfor %}
-</ul>
-
-## Teaching and Training
-
-<ul>
-{% for post in site.teaching reversed %}
-  {% include archive-single-cv.html %}
-{% endfor %}
-</ul>
-
-## Research and Computational Expertise
+Research and Computational Expertise
+======
 
 **Climate science**
 - Climate modelling and climate-model evaluation
@@ -107,7 +103,8 @@ Thesis grade: A
 - LaTeX
 - Reproducible computational workflows
 
-## Research Software
+Research Software
+======
 
 I develop and maintain Python-based workflows for climate-data analysis, model evaluation, and reproducible scientific research.
 
